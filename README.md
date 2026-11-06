@@ -1,6 +1,11 @@
-# MALPAD
+# MALPAD v2.0 — Editor de Texto Interactivo con Semántica en Malbolge Clásico
 
-Editor de texto interactivo cuyas **semanticas de edicion se ejecutan en Malbolge clasico**. Los adaptadores del host solo transportan entrada/salida y materializan capacidades explicitamente autorizadas.
+[![Version](https://img.shields.io/badge/version-2.0-blue.svg)](https://github.com/DannyBaanks/MALPAD)
+[![Classic](https://img.shields.io/badge/target-Classic%2059049-orange.svg)]()
+
+Editor de texto interactivo cuyas **semánticas de edición se ejecutan en Malbolge clásico**. Los adaptadores del host solo transportan entrada/salida y materializan capacidades explícitamente autorizadas.
+
+Parte de la **Suite Experimental de Aplicaciones y Estado v2.0** del ecosistema Malbolge de ISyCo.
 
 ```
 Malbolge decide QUE hacer.
